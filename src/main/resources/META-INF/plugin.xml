@@ -1,0 +1,27 @@
+<idea-plugin>
+    <id>com.example.MyCLionPlugin</id>
+    <name>My CLion Plugin</name>
+    <version>1.0-SNAPSHOT</version>
+    <vendor email="your@email.com" url="https://www.yourwebsite.com">Your Name</vendor>
+
+    <description><![CDATA[
+    My custom plugin for CLion that shows a hello message.<br>
+    <em>This is a simple plugin for educational purposes.</em>
+    ]]></description>
+
+    <depends>com.intellij.modules.clion</depends>
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Add your extensions here -->
+    </extensions>
+
+    <actions>
+        <action id="MyAction"
+                class="com.example.MyAction"
+                text="Show Hello Message"
+                description="Shows hello message from my plugin">
+            <add-to-group group-id="ToolsMenu" anchor="first"/>
+        </action>
+    </actions>
+</idea-plugin>
